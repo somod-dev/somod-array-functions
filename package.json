@@ -1,0 +1,46 @@
+{
+  "name": "somod-array-functions",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "prettier": "npx prettier --check --ignore-unknown --no-error-on-unmatched-pattern ./**/*",
+    "eslint": "npx eslint ./ --no-error-on-unmatched-pattern",
+    "prebuild": "npm run prettier && npm run eslint",
+    "build": "npx somod build --serverless",
+    "pretest": "npm run build",
+    "test": "echo 'No Tests'",
+    "prepack": "npm run test",
+    "deploy": "npx somod deploy"
+  },
+  "author": "Raghavendra K R <raghavendra@sodaru.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/somod-dev/somod-array-functions.git"
+  },
+  "bugs": {
+    "url": "https://github.com/somod-dev/somod-array-functions/issues"
+  },
+  "homepage": "https://github.com/somod-dev/somod-array-functions#readme",
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.164",
+    "aws-sdk": "^2.1693.0",
+    "eslint-config-sodaru": "^1.0.1",
+    "prettier-config-sodaru": "^1.0.0",
+    "somod": "^2.1.1",
+    "somod-middleware": "^2.1.1"
+  },
+  "module": "build/lib/index.js",
+  "typings": "build/lib/index.d.ts",
+  "files": [
+    "build"
+  ],
+  "sideEffects": false,
+  "somod": "2.1.1",
+  "eslintConfig": {
+    "extends": [
+      "sodaru"
+    ]
+  },
+  "prettier": "prettier-config-sodaru"
+}
